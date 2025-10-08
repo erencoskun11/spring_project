@@ -20,6 +20,11 @@ public class EmployeeRepository {
 		return employeeList;
 	}
 	
+	public Employee saveEmployee(Employee employee) {
+		employeeList.add(employee);
+		return employee;
+	}
+	
 	public Employee getEmployeeById(String id) {
 		Employee findEmployee = null;
 		for(Employee employee : employeeList) {
@@ -58,4 +63,5 @@ public class EmployeeRepository {
 		return employeeWithParams;
 	}
 	
+
 }
